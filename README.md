@@ -38,11 +38,8 @@
 
 ### 📈 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hashini0123&bg_color=0d1117&color=40c463&line=40c463&point=FFFFFF&area=true&hide_border=true&hide_title=true" width="100%" alt="Hashini's Activity Graph" />
-</p>
+![Hashini's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hashini0123&bg_color=0d1117&color=40c463&line=40c463&point=FFFFFF&area=true&hide_border=true&hide_title=true)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hashini0123&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashini0123&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="170" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hashini0123&show_icons=true&theme=radical&hide_border=true)
+    
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hashini0123&layout=compact&theme=radical&hide_border=true)
