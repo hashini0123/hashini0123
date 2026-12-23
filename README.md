@@ -4,34 +4,18 @@
 
 <h4 align="center">🎓 Software Engineering Diploma Holder | Full-Stack Developer</h4>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hashini-nanayakkara-11402137a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nanayakkarahashini5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <!-- Namecheap .me domain eka haduwama methana link eka danna -->
-  <!--
-  <a href="https://yourdomain.me" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  -->
-  <img src="https://komarev.com/ghpvc/?username=hashini0123&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</p>
+<h3 align="center">🚀 What I'm Up To</h3>
 
----
-
-### 🚀 About Me
-
-- 💼 Currently working as a **Software Engineering Intern at Catalyst Software**, building real-world applications with **Python & Django**.
-- 🔭 Actively developing full-stack projects using **Java, Spring Boot, Django, and Angular**.
-- 🌱 Expanding my skills in **Full-Stack Architecture, RESTful APIs, Tailwind CSS, and React**.
-- 💬 Ask me about **Java, Spring Boot, Django, Angular, and MySQL**.
-- ⚡ **Fun Fact:** I love exploring new backend architectures and solving complex logical problems!
-
----
-
+- 💼 **Currently:** Software Engineering Intern at **Catalyst Software**, building and maintaining real-world applications with **Python & Django**.
+- 🔭 **Recently shipped:** Full-stack projects including **AI Study Companion** (Spring Boot + React + Ollama), **Construction ERP**, and **Car Rental Management System**.
+- 🌱 **Currently learning:** Scalable backend architectures, Django REST Framework, Angular, React & Next.js.
+- 👯 **Looking to collaborate on:** Full-stack web applications, RESTful APIs, and open-source developer tools.
+- 🤝 **Looking for help with:** System design best practices and cloud deployment workflows.
+- 💬 **Ask me about:** Java, Spring Boot, Python, Django, Angular, MySQL, RESTful Architecture, or Web Security.
+- 📫 **How to reach me:** [nanayakkarahashini5@gmail.com](mailto:nanayakkarahashini5@gmail.com)
+- ⚡ **Fun fact:** I love exploring new backend architectures and solving complex logical problems!
+  ----
+  
 <h3 align="center">🌐 Connect with Me</h3>
 
 <p align="center">
